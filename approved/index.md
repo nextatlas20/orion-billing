@@ -1,6 +1,5 @@
 - 2.9.4 | mei.tanaka | 2
 - 3.2.0 | priya.nair | 3
-- 3.3.0 | jonas.keller | 2
 - 3.4.2 | lucia.ferrari | 2
 - 3.10.0 | lucia.ferrari | 3
 - 4.0.0 | priya.nair | 4
